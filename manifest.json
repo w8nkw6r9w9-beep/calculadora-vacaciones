@@ -1,0 +1,16 @@
+{
+  "name": "Mi Asesor Pyme",
+  "short_name": "Asesor Pyme",
+  "start_url": "./erp.html",
+  "display": "standalone",
+  "background_color": "#0d254c",
+  "theme_color": "#0d254c",
+  "icons": [
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
